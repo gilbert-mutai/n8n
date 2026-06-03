@@ -1,0 +1,26 @@
+# Environment — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# SSL certificates and private keys
+nginx/ssl/*.crt
+nginx/ssl/*.key
+nginx/ssl/*.pem
+nginx/ssl/*.p12
+nginx/ssl/*.pfx
+
+# Docker runtime artifacts
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
